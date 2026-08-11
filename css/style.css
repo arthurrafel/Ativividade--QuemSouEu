@@ -1,0 +1,14 @@
+body{
+    background-color:lightblue;
+    color: blue;
+    font-family: sans-serif;
+}
+
+h1{
+    background-color:white ;
+    padding: 20px;
+}
+
+h2{
+    background-color: yellow;
+}
